@@ -1,0 +1,19 @@
+# PlatformIO build artifacts
+.pio/
+.vscode/ipch/
+.vscode/c_cpp_properties.json
+.vscode/launch.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Compiled binaries
+*.bin
+*.elf
+*.map
+
+# OS
+Thumbs.db
+.DS_Store

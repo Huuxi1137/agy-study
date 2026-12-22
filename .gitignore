@@ -1,0 +1,24 @@
+# PlatformIO / embedded build artifacts
+.pio/
+.vscode/ipch/
+.vscode/c_cpp_properties.json
+.vscode/launch.json
+*.bin
+*.elf
+*.map
+
+# Python / uv / CAD generated artifacts
+__pycache__/
+*.py[cod]
+.venv/
+*.stl
+
+# Secrets & local environment files
+.env
+.env.*
+!.env.example
+
+# OS metadata
+Thumbs.db
+.DS_Store
+desktop.ini

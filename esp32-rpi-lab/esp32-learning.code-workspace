@@ -1,0 +1,20 @@
+{
+  "folders": [
+    {
+      "name": "Lab 01 - Hello & Blink",
+      "path": "02-esp32/lab01_hello_blink"
+    },
+    {
+      "name": "学习笔记与总目录",
+      "path": "."
+    }
+  ],
+  "settings": {
+    "platformio-ide.autoOpenPlatformIOHome": false,
+    "editor.fontSize": 15,
+    "editor.tabSize": 2,
+    "editor.wordWrap": "on",
+    "files.encoding": "utf8",
+    "terminal.integrated.defaultProfile.windows": "PowerShell"
+  }
+}
